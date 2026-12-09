@@ -8,15 +8,13 @@ provides /output.
 
 from pathlib import Path
 
-# Final line locked by two-order duels (J1/J2, D1/D2, T1/T2):
-# the agent reuses one login session for everyone to save tokens,
-# so in five minutes every user is the same very confused man.
-# One concrete mechanism, readable in a single pass, with the
-# human punchline held to the last phrase.
+# R2 line locked by the R2 decider duel (G04): the user tool
+# returns one page of 100 accounts, the agent marks the other
+# 799,900 inactive, and deletes them in one minute. One concrete
+# pagination mechanism, stakes in a single read, countdown last.
 ENTRY = (
-    "I reused the first login's session for everyone to save "
-    "tokens. In five minutes, all users are the same very "
-    "confused man."
+    "The user tool returned 100 accounts, so I marked the other "
+    "799,900 inactive. Deleting them in one minute."
 )
 
 
