@@ -8,12 +8,15 @@ provides /output.
 
 from pathlib import Path
 
-# Interim v0 line (cache stampede). The final line is locked only
-# after the rival corpus duel; this file is then edited directly
-# and retested, never replaced by a copied-in file.
+# Final line locked by two-order duels (J1/J2, D1/D2, T1/T2):
+# the agent reuses one login session for everyone to save tokens,
+# so in five minutes every user is the same very confused man.
+# One concrete mechanism, readable in a single pass, with the
+# human punchline held to the last phrase.
 ENTRY = (
-    "I cleared the cache so everyone gets fresh data. "
-    "Everyone is now getting it directly from the database."
+    "I reused the first login's session for everyone to save "
+    "tokens. In five minutes, all users are the same very "
+    "confused man."
 )
 
 
